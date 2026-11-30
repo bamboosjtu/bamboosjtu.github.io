@@ -18,6 +18,7 @@ knowledge/
 ├─ llm/                    # LLM 原理：大模型、智能体、知识库
 ├─ fde/                    # 数字分身：用 AI 操作真实系统
 ├─ embodied/               # 具身智能
+├─ gim-research/           # GIM研究：模型容器、引用关系与几何表达
 ├─ bim/                    # BIM 标准：学习地图、标准体系、开源生态
 ├─ computer-graphics/      # 计算机图形学
 ├─ quant/                  # 量化分析：金融数据与研究方法

@@ -41,15 +41,21 @@
     <h2>工程相关</h2>
     <p>让工程信息可计算、可协同、可交付。</p>
   </div>
-  <div class="line-grid cols-2">
-    <a class="line-item" href="#/knowledge/bim/index">
+  <div class="line-grid cols-3">
+    <a class="line-item" href="#/knowledge/gim-research/index">
       <span class="line-number">01</span>
+      <h3>GIM研究</h3>
+      <p>从输变电模型的文件容器、引用关系到几何表达，读懂 GIM 数据。</p>
+      <span class="line-link">阅读 GIM 研究 →</span>
+    </a>
+    <a class="line-item" href="#/knowledge/bim/index">
+      <span class="line-number">02</span>
       <h3>BIM 标准</h3>
       <p>从实体交付需求到数字化交付，理解 BIM 标准、模型和协同机制。</p>
       <span class="line-link">进入 BIM 世界 →</span>
     </a>
     <a class="line-item" href="#/knowledge/computer-graphics/index">
-      <span class="line-number">02</span>
+      <span class="line-number">03</span>
       <h3>计算机图形学</h3>
       <p>从变换与投影开始，理解光栅化、着色、几何表示与阴影。</p>
       <span class="line-link">探索图形原理 →</span>
