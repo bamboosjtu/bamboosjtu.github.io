@@ -52,6 +52,7 @@
   - [03 GIM 模型中各类文件的作用](knowledge/gim-research/03-GIM模型文件)
   - [04 GIM 模型几何表达总览](knowledge/gim-research/04-GIM模型几何总览)
   - [05 参数化基本图元 .mod 详解（变电篇）](knowledge/gim-research/05-变电参数化基本图元)
+  - [06 线路 .mod 详解](knowledge/gim-research/06-线路MOD详解)
 - [BIM 标准](knowledge/bim/index)
   - [01 BIM学习地图](knowledge/bim/01-BIM学习地图)
   - [02 BIM标准体系](knowledge/bim/02-BIM标准体系)

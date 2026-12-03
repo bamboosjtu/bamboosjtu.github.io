@@ -37,6 +37,11 @@
       <h4>参数化基本图元 .mod 详解（变电篇）</h4>
       <p>29种基本图元及其布尔运算。</p>
     </a>
+    <a class="doc-item" href="#/knowledge/gim-research/06-线路MOD详解">
+      <span class="doc-num">06</span>
+      <h4>线路 .mod 详解</h4>
+      <p>拆解通道地物、地脚螺栓、基础、杆塔与导地线的五种写法。</p>
+    </a>
   </div>
 </section>
 
