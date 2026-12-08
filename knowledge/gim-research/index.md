@@ -42,6 +42,11 @@
       <h4>线路 .mod 详解</h4>
       <p>拆解通道地物、地脚螺栓、基础、杆塔与导地线的五种写法。</p>
     </a>
+    <a class="doc-item" href="#/knowledge/gim-research/07-三角形网格STL详解">
+      <span class="doc-num">07</span>
+      <h4>三角形网格 .stl 详解</h4>
+      <p>拆解二进制 STL 的 50 字节面片、重复顶点与 GIM 外层配色。</p>
+    </a>
   </div>
 </section>
 
